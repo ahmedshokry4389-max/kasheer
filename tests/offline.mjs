@@ -64,7 +64,7 @@ try{
  const a=await device()
  await nav(a,'stock')
  await click(a,'[data-a=edit]')
- for(const [name,v] of Object.entries({name:'برتقال',code:'901',open:'1',cost:'15',price:'20'}))await a.fill('dialog [name='+name+']',v)
+ for(const [name,v] of Object.entries({name:'برتقال',unit:'كجم',code:'901',open:'1',cost:'15',price:'20'}))await a.fill('dialog [name='+name+']',v)
  await submit(a)
  await stockIs(a,1000)
  const b=await device()
